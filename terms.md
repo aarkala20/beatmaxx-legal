@@ -26,7 +26,7 @@ Don't upload content you don't have rights to; don't try to get around plan limi
 or security; don't reverse engineer, scrape or overload the service; don't use it for anything unlawful.
 
 ## 5. Subscriptions (BeatMaxx Pro)
-- Pro is sold as auto-renewing weekly, monthly or yearly subscriptions through the App Store. Prices are shown in
+- Pro is sold as auto-renewing monthly or yearly subscriptions through the App Store. Prices are shown in
   the app before you buy.
 - Payment is charged to your Apple ID at confirmation. Subscriptions renew automatically unless auto-renew is
   turned off at least 24 hours before the end of the current period. Manage or cancel in your Apple ID settings.
