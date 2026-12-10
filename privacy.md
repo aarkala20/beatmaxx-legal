@@ -49,7 +49,7 @@ models.
 | Provider | What it does for us | Data it handles |
 |---|---|---|
 | Supabase | Database, sign-in, file storage | Everything in section 1 except payment data |
-| Fly.io | Runs our API and analysis workers | Uploaded audio while it is analyzed, reports, logs |
+| Modal | Runs our API and analysis workers | Uploaded audio while it is analyzed, reports, logs |
 | Anthropic | AI wording and coach answers, only if you opt in | See section 3 |
 | Apple | Payments, Sign in with Apple, push delivery | Payment details (Apple only), Apple ID token, push token |
 | RevenueCat | Manages subscriptions | Your BeatMaxx user ID, purchase and renewal events |
