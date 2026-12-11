@@ -1,6 +1,6 @@
 # BeatMaxx Privacy Policy
 
-**Effective date:** December 10, 2026  ·  **Operator:** Arkala Enterprises LLC, Texas, USA  ·  **Contact:** aman@arkalaenterprises.com
+**Effective date:** December 10, 2026  ·  **Last updated:** December 10, 2026  ·  **Operator:** Arkala Enterprises LLC, Texas, USA  ·  **Contact:** aman@arkalaenterprises.com
 
 BeatMaxx is operated by Arkala Enterprises LLC ("we", "us"). BeatMaxx analyzes beats you upload and tells you what to fix. This policy explains what we collect, why, who
 else processes it, and the choices you have.
@@ -40,8 +40,8 @@ changes them. If you turn on **AI-written report** (off by default), we send Ant
 - your genre, DAW, stage and experience level;
 - any coach questions you type.
 
-We never send audio, file names or track titles. Turn this off at any time in Settings; reports then use our
-standard wording. Anthropic processes this data under its commercial API terms and does not use it to train its
+We never send audio, file names or track titles. You can change this in Settings when AI features are
+available; with it off, reports use our standard wording. Anthropic processes this data under its commercial API terms and does not use it to train its
 models.
 
 ## 4. Service providers
@@ -73,7 +73,8 @@ transferred to and processed in the United States.
   right away, and asks RevenueCat to delete your purchase record. It does **not** cancel an App Store
   subscription: cancel that in your Apple ID settings. We keep a one-way hash of your install identifier so
   deleting and reinstalling doesn't give another free scan.
-- **Turn AI-written reports off** in Settings.
+- **AI-written reports** are off unless you turn them on. You can change this in Settings when AI features are
+  available.
 - **Notifications:** turn them off in iOS Settings.
 - Depending on where you live (e.g. GDPR, UK GDPR, CCPA/CPRA) you may have rights to access, correct, delete or
   port your data, or to object. Email aman@arkalaenterprises.com and we will respond within 30 days.
@@ -92,3 +93,5 @@ Audio links expire in minutes. No system is perfectly secure; tell us at aman@ar
 ## 9. Changes
 
 We will update this page and the effective date, and tell you in the app when a change is material.
+
+Support and FAQ: [support page](support.html).

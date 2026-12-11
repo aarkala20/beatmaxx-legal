@@ -54,4 +54,4 @@ the State of Texas, USA, without regard to conflict-of-law rules. Disputes will 
 federal courts located in Texas, unless the law where you live gives you the right to bring a claim there.
 
 ## 10. Contact
-Questions about these terms: aman@arkalaenterprises.com.
+Questions about these terms: aman@arkalaenterprises.com. Help and FAQ: [support page](support.html).
